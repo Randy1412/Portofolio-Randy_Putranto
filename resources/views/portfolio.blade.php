@@ -57,10 +57,10 @@
             <div class="relative w-72 h-72 md:w-96 md:h-96">
                 <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-neon-blue via-neon-indigo to-neon-purple opacity-20 blur-2xl"></div>
                 <div class="absolute inset-2 rounded-full glass-card border border-slate-700/50 overflow-hidden flex items-center justify-center p-2 bg-slate-900/80 z-10">
-                    <!-- Placeholder for Image -->
+                    <!-- Profile Image -->
                     <div class="w-full h-full rounded-full bg-slate-800 flex items-center justify-center overflow-hidden relative">
-                        <i class="ph-duotone ph-user text-8xl text-slate-600 absolute opacity-50"></i>
-                        <div class="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-purple-500/20 mix-blend-overlay"></div>
+                        <img src="{{ asset('images/profile.jpg') }}" alt="{{ $profile['name'] }}" class="w-full h-full object-cover object-top">
+                        <div class="absolute inset-0 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 mix-blend-overlay pointer-events-none"></div>
                     </div>
                 </div>
                 
