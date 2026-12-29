@@ -61,8 +61,8 @@
         </div>
         @else
         <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            @foreach($projects as $project)
-            <div class="glass-card rounded-3xl overflow-hidden group hover:-translate-y-1 transition-all duration-300 hover:shadow-[0_10px_30px_rgba(99,102,241,0.1)] border-slate-700/50 hover:border-neon-indigo/50 flex flex-col h-full relative">
+            @foreach($projects as $index => $project)
+            <div data-reveal style="--reveal-delay: {{ ($index % 6) * 80 }}ms" class="glass-card rounded-3xl overflow-hidden group hover:-translate-y-1.5 transition-all duration-300 hover:shadow-[0_10px_30px_rgba(99,102,241,0.12)] border-slate-700/50 hover:border-neon-indigo/50 flex flex-col h-full relative">
                 @if($project['featured'])
                 <div class="absolute top-4 left-4 z-20 flex h-3 w-3">
                   <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-neon-indigo opacity-75"></span>

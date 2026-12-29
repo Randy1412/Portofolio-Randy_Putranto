@@ -144,8 +144,8 @@
         <h2 class="text-2xl font-bold mb-10">Other <span class="gradient-text">Recent Works</span></h2>
         
         <div class="grid md:grid-cols-3 gap-6">
-            @foreach($otherProjects as $other)
-            <a href="{{ route('projects.show', $other['slug']) }}" class="glass-card rounded-2xl p-4 group hover:-translate-y-1 transition-all border-slate-700/50 hover:border-neon-indigo/50 flex flex-col h-full">
+            @foreach($otherProjects as $index => $other)
+            <a href="{{ route('projects.show', $other['slug']) }}" data-reveal style="--reveal-delay: {{ $index * 90 }}ms" class="glass-card rounded-2xl p-4 group hover:-translate-y-1.5 transition-all duration-300 border-slate-700/50 hover:border-neon-indigo/50 flex flex-col h-full">
                 <div class="h-32 w-full rounded-xl bg-slate-900/80 relative flex items-center justify-center overflow-hidden mb-4">
                     <i class="ph-duotone {{ $other['image'] ?? 'ph-code' }} text-4xl text-slate-700 group-hover:text-neon-blue transition-colors relative z-10"></i>
                 </div>
