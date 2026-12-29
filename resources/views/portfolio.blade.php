@@ -5,7 +5,7 @@
 <!-- HERO SECTION -->
 <section id="home" class="min-h-screen flex items-center justify-center pt-24 pb-12 px-6 relative">
     <div class="max-w-5xl mx-auto w-full grid md:grid-cols-2 gap-12 items-center">
-        <div class="flex flex-col space-y-6 order-2 md:order-1 relative z-10 opacity-0 animate-fade-up">
+        <div class="flex flex-col space-y-6 order-2 md:order-1 relative z-10 animate-fade-up">
             <div class="inline-flex items-center space-x-2 glass-card px-4 py-2 rounded-full w-max border-neon-indigo/30">
                 <span class="relative flex h-3 w-3">
                   <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
@@ -94,16 +94,16 @@
             </div>
         </div>
         
-        <div class="order-1 md:order-2 flex justify-center relative animate-float opacity-0 animate-fade-up" style="animation-delay: 150ms;">
+        <div class="order-1 md:order-2 flex justify-center relative animate-fade-up" style="animation-delay: 150ms;">
             <!-- Profile Image Frame -->
-            <div class="relative w-72 h-72 md:w-96 md:h-96 group">
+            <div class="relative w-72 h-72 md:w-96 md:h-96 group animate-float">
                 <div class="absolute -inset-4 rounded-full border border-dashed border-neon-indigo/30 animate-spin-slow pointer-events-none"></div>
                 <div class="absolute -inset-2 rounded-full bg-gradient-to-tr from-neon-blue via-neon-indigo to-neon-purple opacity-30 blur-2xl group-hover:opacity-50 transition-opacity duration-500"></div>
                 <div class="absolute inset-0 rounded-full bg-gradient-to-tr from-neon-blue via-neon-indigo to-neon-purple p-[2px] z-10 shadow-[0_0_40px_rgba(99,102,241,0.25)]">
                     <div class="w-full h-full rounded-full bg-slate-900/95 p-2 flex items-center justify-center overflow-hidden">
                         <!-- Profile Image -->
                         <div class="w-full h-full rounded-full bg-slate-800 flex items-center justify-center overflow-hidden relative">
-                            <img src="{{ asset('images/profile.jpg') }}" alt="{{ $profile['name'] }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out">
+                            <img src="/images/profile.jpg" alt="{{ $profile['name'] }}" class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700 ease-out">
                             <div class="absolute inset-0 bg-gradient-to-t from-navy-900/40 via-transparent to-indigo-500/10 pointer-events-none"></div>
                         </div>
                     </div>
